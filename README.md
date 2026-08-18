@@ -2,6 +2,13 @@
 
 Sistema de CRUD de produtos em **Java**, refatorado com separação de camadas e princípios de Clean Code.
 
+## About this project
+This is version 2 of the products CRUD project, refactored to separate
+responsibilities into layers (model, repository, service) and apply
+Clean Code principles. The original version, built with a single class
+and ArrayList only, is kept at product-management-java as a record of
+the starting point.
+
 ## Arquitetura
 
 ```
